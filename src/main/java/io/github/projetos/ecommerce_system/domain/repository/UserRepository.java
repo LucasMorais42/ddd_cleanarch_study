@@ -8,3 +8,4 @@ public interface UserRepository {
 
     Usuario cadastrar(Usuario usuario);
 }
+a
